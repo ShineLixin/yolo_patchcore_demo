@@ -1,0 +1,13 @@
+# Python 3.10 推荐
+torch>=2.4,<2.8
+torchvision>=0.19,<0.24
+ultralytics>=8.3
+faiss-cpu>=1.8        # 有 GPU 可换 conda install -c pytorch faiss-gpu
+opencv-python>=4.9
+numpy>=1.26
+scikit-learn>=1.4
+scikit-image>=0.22
+pandas>=2.0
+matplotlib>=3.8
+pyyaml>=6.0
+tqdm>=4.66

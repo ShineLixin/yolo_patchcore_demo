@@ -1,0 +1,11 @@
+data/
+runs/
+tmp/
+.venv/
+venv/
+*.pt
+*.part
+*.onnx
+*.engine
+__pycache__/
+.ipynb_checkpoints/
